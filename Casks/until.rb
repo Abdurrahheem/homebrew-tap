@@ -1,6 +1,6 @@
 cask "until" do
-  version "1.0.0"
-  sha256 "27034cabf16230f69bce1001bce81e272022b262885beecfadf0e04ce4cdac35"
+  version "1.0.1"
+  sha256 "8f9e6cd26fc322bcdf6496ffbabfdb280378466bffe7ff044f3b9d1f6da1232e"
 
   url "https://github.com/Abdurrahheem/until/releases/download/v#{version}/Until-macOS.zip"
   name "Until"
